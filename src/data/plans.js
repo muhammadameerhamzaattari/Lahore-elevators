@@ -1,0 +1,6 @@
+// Demo maintenance plans. Inspection details and pricing are confirmed with each customer.
+export const plans = [
+  { name: "Basic Maintenance", description: "Simple regular care for lifts in small buildings.", includes: ["Regular visits", "Basic cleaning and checking", "Simple report"], frequency: "Confirmed after site inspection", support: "Support details are confirmed in your service agreement", price: "Request a Quote", popular: false, order: 1, published: true },
+  { name: "Standard Maintenance", description: "A balanced plan for apartments, offices and plazas.", includes: ["Regular visits", "Checking of doors, controls and safety parts", "Minor adjustments", "Service report"], frequency: "Confirmed after site inspection", support: "Support details are confirmed in your service agreement", price: "Request a Quote", popular: true, order: 2, published: true },
+  { name: "Comprehensive Maintenance", description: "Detailed care for busy buildings such as hospitals and malls.", includes: ["Detailed inspections", "Part checks and adjustments", "Repair support", "Detailed service report"], frequency: "Confirmed after site inspection", support: "Support details are confirmed in your service agreement", price: "Request a Quote", popular: false, order: 3, published: true },
+];
